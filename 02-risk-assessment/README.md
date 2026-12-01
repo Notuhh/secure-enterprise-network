@@ -139,3 +139,36 @@ Risk response decisions are considered part of the broader risk management proce
 ### Methodology Reference
 
 [NIST SP 800-30 Rev. 1 - Guide for Conducting Risk Assessments](https://doi.org/10.6028/NIST.SP.800-30r1)
+
+## Risk Assessment Deliverables
+
+The initial risk assessment has been documented in the [ADS Risk Register](./ADS-Risk-Register.xlsx).
+
+The workbook contains four worksheets:
+
+- **Risk Register:** Ten identified risk scenarios, including initial risk ratings, proposed mitigations, NIST control references, and projected residual risk ratings.
+- **Asset Inventory:** Fifteen identified assets evaluated according to confidentiality, integrity, and availability.
+- **Risk Matrix:** The ADS risk scoring methodology, severity classifications, and likelihood and impact definitions.
+- **Revision History:** Documentation of changes made throughout the risk assessment lifecycle.
+
+## Risk Assessment Results
+
+| Risk Level | Initial Risk | Projected Residual Risk |
+|---|---:|---:|
+| Critical | 0 | 0 |
+| High | 7 | 0 |
+| Moderate | 3 | 6 |
+| Low | 0 | 4 |
+| **Total** | **10** | **10** |
+
+The proposed mitigations will inform the enterprise network design and security control implementation.
+
+Residual risk ratings remain estimates until the proposed controls have been implemented and validated through testing. The risk assessment will be maintained throughout the project lifecycle.
+
+## Assessment Status
+
+The initial risk assessment is complete for the planning phase. Proposed mitigations and NIST control mappings remain subject to review, implementation, and validation.
+
+Additional risks may be identified and documented as the enterprise network project progresses.
+
+
