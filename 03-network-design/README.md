@@ -40,3 +40,22 @@ The network design is intended to support business operations while addressing t
 The enterprise network will be designed and simulated using Cisco Packet Tracer.
 
 Security controls and technologies that cannot be fully implemented within the simulation environment will be documented as conceptual implementations or simulation limitations.
+
+## 5. Network Architecture
+
+### 5.1 Architecture Selection
+
+ADS will implement a redundant two-tier enterprise network architecture, commonly referred to as a collapsed core architecture.
+
+The architecture will consist of two primary layers:
+
+- **Collapsed Core Layer:** Responsible for inter-VLAN routing, traffic aggregation, policy enforcement, and network redundancy.
+- **Access Layer:** Responsible for connecting employee workstations, printers, wireless access points, and other network endpoints.
+
+### 5.2 Design Justification
+
+A two-tier architecture was selected based on the current size, operational requirements, and anticipated growth of ADS.
+
+A three-tier architecture would introduce unnecessary equipment costs and administrative complexity for a single-facility organization of this size.
+
+Redundant collapsed core switches are proposed to reduce the risk of facility-wide network disruption identified in risk scenario R-002.
