@@ -170,3 +170,18 @@ following NIST SP 800-53 controls:
 
 Protocol support and failover functionality will be
 verified during implementation and testing.
+
+### 8.5 Server Infrastructure Redundancy
+
+Two dedicated server access switches will be deployed
+to reduce the impact of a single switch failure.
+
+Redundant DHCP and DNS servers will be distributed
+across separate server switches to maintain critical
+network services during infrastructure failures.
+
+Both server switches will maintain redundant uplink
+connections to the collapsed core switches.
+
+Individual non-redundant servers remain susceptible
+to hardware and connectivity failures.
