@@ -134,3 +134,39 @@ The second and third usable IP addresses will be reserved for the respective col
 VLAN 999 will not require an IP subnet or routing interface.
 
 Unallocated address space will remain available for future infrastructure, routed transit networks, and organizational expansion.
+
+## 8. Network Redundancy and Availability
+
+### 8.1 Gateway Redundancy
+
+Hot Standby Router Protocol (HSRP) is proposed to provide
+default gateway redundancy between the two collapsed
+core switches.
+
+Each routed VLAN will utilize a shared virtual gateway
+to maintain connectivity during a core switch failure.
+
+### 8.2 Physical Link Redundancy
+
+Each of the six proposed access switches will connect
+to both collapsed core switches, resulting in twelve
+redundant access-layer uplink connections.
+
+### 8.3 Loop Prevention
+
+Rapid PVST+ is proposed to prevent Layer 2 switching
+loops while maintaining alternative network paths
+during infrastructure failures.
+
+### 8.4 Risk Mitigation
+
+These redundancy measures support the mitigation of
+R-002 (Core Switch Failure) and align with the
+following NIST SP 800-53 controls:
+
+- CP-2: Contingency Planning
+- CP-8: Telecommunications Services
+- CP-10: System Recovery and Reconstitution
+
+Protocol support and failover functionality will be
+verified during implementation and testing.
