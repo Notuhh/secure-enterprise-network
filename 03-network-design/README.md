@@ -59,3 +59,20 @@ A two-tier architecture was selected based on the current size, operational requ
 A three-tier architecture would introduce unnecessary equipment costs and administrative complexity for a single-facility organization of this size.
 
 Redundant collapsed core switches are proposed to reduce the risk of facility-wide network disruption identified in risk scenario R-002.
+
+### 5.3 Network Access Policy
+
+ADS will implement a default-deny policy for interdepartmental network communications.
+
+Traffic between departmental VLANs will be denied by default, with explicit exceptions established according to authorized business requirements.
+
+Extended Access Control Lists (ACLs) will be implemented on the collapsed core switches to enforce traffic restrictions between network segments.
+
+This approach supports the principle of least privilege and addresses unauthorized access risks identified in the ADS risk assessment.
+
+Relevant NIST SP 800-53 Rev. 5 controls include:
+
+- AC-3: Access Enforcement
+- AC-4: Information Flow Enforcement
+- AC-6: Least Privilege
+- SC-7: Boundary Protection
