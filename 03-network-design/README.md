@@ -76,3 +76,29 @@ Relevant NIST SP 800-53 Rev. 5 controls include:
 - AC-4: Information Flow Enforcement
 - AC-6: Least Privilege
 - SC-7: Boundary Protection
+
+## 6. Logical Network Segmentation
+
+### 6.1 VLAN Assignments
+
+| VLAN ID | VLAN Name | Purpose |
+|---|---|---|
+| 10 | ADMIN | Administration |
+| 20 | FINANCE | Financial operations |
+| 30 | OPERATIONS | Warehouse operations |
+| 40 | SALES | Sales department |
+| 50 | IT | IT personnel |
+| 60 | GUEST | Guest wireless access |
+| 70 | SERVERS | Centralized network services |
+| 80 | MANAGEMENT | Network infrastructure management |
+| 999 | PARKING | Unused switch ports |
+
+### 6.2 Segmentation Justification
+
+Departmental VLANs provide logical separation between business functions and support the enforcement of network access policies.
+
+Dedicated server and management VLANs reduce the potential impact of compromised endpoints and unauthorized access.
+
+Access to the management VLAN will be restricted to authorized administrative devices and services.
+
+Unused switch ports will be assigned to VLAN 999 and administratively disabled.
