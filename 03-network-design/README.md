@@ -185,3 +185,29 @@ connections to the collapsed core switches.
 
 Individual non-redundant servers remain susceptible
 to hardware and connectivity failures.
+
+## 9. Simulation Scope
+
+The ADS network will initially utilize a representative
+simulation within Cisco Packet Tracer.
+
+The simulation will maintain the proposed network
+infrastructure while reducing the number of employee
+and guest endpoints.
+
+The underlying network design, IP addressing scheme,
+and physical port capacity will accommodate the full
+organizational requirements and anticipated 30% growth.
+
+This approach reduces simulation complexity while
+supporting functional testing of:
+
+- VLAN segmentation
+- Inter-VLAN routing
+- DHCP and DNS services
+- Access control lists
+- Gateway redundancy
+- Physical link redundancy
+- Wireless guest isolation
+- Secure remote administration
+- Centralized logging
