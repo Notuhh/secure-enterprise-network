@@ -211,3 +211,26 @@ supporting functional testing of:
 - Wireless guest isolation
 - Secure remote administration
 - Centralized logging
+
+## 10. Hardware Selection and Validation
+
+### 10.1 Collapsed Core Switch Selection
+
+The originally proposed Cisco 3560-24PS switches
+were replaced with Cisco 3650-24PS switches due to
+limited Gigabit Ethernet port availability.
+
+Preliminary hardware validation confirmed:
+
+- Sufficient Gigabit Ethernet interface capacity
+- Layer 3 routing command support
+- HSRP command support
+- Rapid PVST+ command support
+- Extended ACL command support
+- DHCP relay command support
+
+This revision improves uplink bandwidth capacity
+and supports future network expansion.
+
+Functional validation will be performed during
+implementation and testing.
