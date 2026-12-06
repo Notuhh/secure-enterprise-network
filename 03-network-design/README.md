@@ -102,3 +102,35 @@ Dedicated server and management VLANs reduce the potential impact of compromised
 Access to the management VLAN will be restricted to authorized administrative devices and services.
 
 Unused switch ports will be assigned to VLAN 999 and administratively disabled.
+
+## 7. IP Addressing and Subnetting
+
+### 7.1 Addressing Strategy
+
+ADS will utilize the private IPv4 address block 10.10.0.0/16.
+
+Variable Length Subnet Masking (VLSM) will be implemented to allocate address space efficiently based on departmental requirements, infrastructure requirements, and anticipated growth.
+
+### 7.2 Subnet Allocation
+
+| VLAN | Department | Network Address | Subnet Mask | Usable Host Range | Broadcast Address |
+|---|---|---|---|---|---|
+| 10 | Administration | 10.10.0.128/27 | 255.255.255.224 | 10.10.0.129 - 10.10.0.158 | 10.10.0.159 |
+| 20 | Finance | 10.10.0.160/27 | 255.255.255.224 | 10.10.0.161 - 10.10.0.190 | 10.10.0.191 |
+| 30 | Operations | 10.10.0.0/26 | 255.255.255.192 | 10.10.0.1 - 10.10.0.62 | 10.10.0.63 |
+| 40 | Sales | 10.10.0.64/26 | 255.255.255.192 | 10.10.0.65 - 10.10.0.126 | 10.10.0.127 |
+| 50 | IT | 10.10.1.32/28 | 255.255.255.240 | 10.10.1.33 - 10.10.1.46 | 10.10.1.47 |
+| 60 | Guest | 10.10.0.192/27 | 255.255.255.224 | 10.10.0.193 - 10.10.0.222 | 10.10.0.223 |
+| 70 | Servers | 10.10.0.224/27 | 255.255.255.224 | 10.10.0.225 - 10.10.0.254 | 10.10.0.255 |
+| 80 | Management | 10.10.1.0/27 | 255.255.255.224 | 10.10.1.1 - 10.10.1.30 | 10.10.1.31 |
+| 999 | Parking | N/A | N/A | N/A | N/A |
+
+### 7.3 Addressing Conventions
+
+The first usable IP address within each routed VLAN will be reserved for the virtual default gateway.
+
+The second and third usable IP addresses will be reserved for the respective collapsed core switch interfaces.
+
+VLAN 999 will not require an IP subnet or routing interface.
+
+Unallocated address space will remain available for future infrastructure, routed transit networks, and organizational expansion.
